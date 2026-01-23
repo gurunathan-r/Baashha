@@ -1,4 +1,4 @@
-# 🛡️ Baashha – Advanced Phishing URL Detection Framework
+# 🛡️ Baashha – Advanced Phishing URL Detection Framework Using Data Analysis
 
 Baashha is an advanced phishing URL detection framework designed to safeguard users and organizations from deceptive web links used in phishing attacks. It focuses on identifying **visually misleading URLs** that exploit sophisticated obfuscation techniques commonly used by attackers.
 
